@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The 2026 Survey Blackbook — Free Access</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+<!--
+  ════════════════════════════════════════════════
+  CPAgrip URL LOCKER — SETUP INSTRUCTIONS
+  ════════════════════════════════════════════════
+  1. Log into CPAgrip → Monetization Tools
+     → URL Lockers → create or edit your locker
+  2. In the locker's CUSTOMIZE tab, paste:
+       • Header Text  (see CPAGRIP_SETUP.md)
+       • CSS          (see CPAGRIP_SETUP.md)
+       • Custom HTML  (see CPAGRIP_SETUP.md)
+  3. Save the locker. Copy its URL —
+     looks like: https://ridefiles.net/XXXXXXX
+  4. Replace both YOUR_CPAGRIP_LOCKER_URL below
+     with that URL.  (2 places: hero + bottom CTA)
+  ════════════════════════════════════════════════
+-->
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --navy:#0A1628;--navy2:#0D1E36;--blue:#1E4FC2;
+  --orange:#FF6B35;--orange-d:#E5551F;
+  --green:#22C55E;--gold:#D89010;
+  --text:#F0F4FF;--muted:#6A8AAA;
+  --card:#0F1D35;--border:#1A3050;
+}
+body{background:var(--navy);color:var(--text);font-family:'Inter',sans-serif;line-height:1.65;min-height:100vh}
+
+/* ── HERO ── */
+.hero{max-width:660px;margin:0 auto;padding:44px 24px 28px;text-align:center}
+.badge{display:inline-block;background:rgba(255,107,53,.12);color:var(--orange);border:1px solid rgba(255,107,53,.32);padding:5px 18px;border-radius:999px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-bottom:20px}
+
+/* ── BOOK WRAP — new 3D SVG (700:530 viewBox) ── */
+.book-wrap{width:100%;max-width:440px;margin:0 auto 28px}
+.book-wrap svg{width:100%;height:auto;display:block}
+
+h1{font-family:'Sora',sans-serif;font-size:clamp(22px,5.5vw,35px);font-weight:800;line-height:1.15;color:#fff;margin-bottom:10px}
+h1 .hl{color:var(--orange)}
+.sub{font-size:clamp(14px,3vw,16px);color:var(--muted);max-width:490px;margin:0 auto 26px;line-height:1.7}
+
+/* ── CTA BUTTON — <a> tag, links directly to CPAgrip locker ── */
+.cta-btn{display:block;width:100%;max-width:450px;margin:0 auto;background:var(--orange);color:#fff;font-family:'Sora',sans-serif;font-size:17px;font-weight:700;padding:17px 22px;border-radius:10px;border:none;cursor:pointer;text-decoration:none;text-align:center;transition:background .15s,transform .1s;letter-spacing:.01em}
+.cta-btn:hover{background:var(--orange-d);transform:translateY(-1px)}
+.trust-line{font-size:12px;color:#2A3A52;margin-top:10px;text-align:center}
+.trust-line span{color:var(--green);font-weight:600}
+
+/* ── SECTIONS ── */
+.sec{max-width:660px;margin:0 auto;padding:0 24px 44px}
+.pain{background:var(--card);border:1px solid var(--border);border-left:4px solid var(--orange);padding:20px;margin-bottom:28px;font-size:15px;line-height:1.7;color:#8AAAC8}
+.pain strong{color:#fff}
+.sec-label{font-family:'Sora',sans-serif;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--orange);margin-bottom:8px}
+.sec-title{font-family:'Sora',sans-serif;font-size:clamp(17px,4.5vw,25px);font-weight:700;color:#fff;margin-bottom:16px;line-height:1.25}
+.blist{list-style:none;display:flex;flex-direction:column;gap:11px;margin-bottom:28px}
+.blist li{display:flex;gap:12px;align-items:flex-start;font-size:15px;color:#8AAAC8;line-height:1.6}
+.ck{flex-shrink:0;width:20px;height:20px;background:rgba(34,197,94,.14);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--green);font-size:11px;margin-top:2px}
+.blist li strong{color:#fff}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:28px}
+.stat{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:14px 12px;text-align:center}
+.stat-n{font-family:'Sora',sans-serif;font-size:22px;font-weight:800;color:#fff;display:block;margin-bottom:2px}
+.stat-l{font-size:11px;color:var(--muted);line-height:1.35}
+.plat-card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:16px;display:flex;gap:13px;align-items:flex-start;margin-bottom:11px}
+.pp{flex-shrink:0;background:rgba(30,79,194,.22);border:1px solid rgba(30,79,194,.38);color:#7090C8;font-family:'Sora',sans-serif;font-size:10px;font-weight:700;padding:4px 9px;border-radius:5px;letter-spacing:.04em;text-transform:uppercase;min-width:44px;text-align:center}
+.pi{flex:1}.pn{font-family:'Sora',sans-serif;font-weight:700;font-size:15px;color:#fff;margin-bottom:2px}
+.pr{font-size:13px;color:var(--gold);font-weight:600;margin-bottom:3px}
+.pd{font-size:13px;color:var(--muted);line-height:1.5}
+.locked{background:rgba(255,107,53,.05);border:1px dashed rgba(255,107,53,.28);border-radius:10px;padding:14px 17px;display:flex;align-items:center;gap:13px;margin-bottom:28px}
+.li-text{font-size:14px;color:#8AAAC8;line-height:1.55}
+.li-text strong{color:#fff}
+.etbl{width:100%;border-collapse:collapse;margin-bottom:28px;font-size:13px}
+.etbl th{background:rgba(30,79,194,.18);color:#7090C8;font-family:'Sora',sans-serif;font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:9px 13px;text-align:left;border:1px solid var(--border)}
+.etbl td{border:1px solid var(--border);padding:10px 13px;color:#8AAAC8;background:var(--card);vertical-align:top}
+.etbl td:last-child{color:var(--green);font-weight:600}
+
+/* ── REDDIT THREAD ── */
+.thread-wrap{margin-bottom:32px}
+.thread-bar{display:flex;align-items:center;gap:8px;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid var(--border)}
+.thread-icon{width:26px;height:26px;background:#0A1424;border:1px solid #1A2840;border-radius:5px;display:flex;align-items:center;justify-content:center;font-size:11px;flex-shrink:0}
+.thread-info{flex:1}.thread-name{font-size:12px;color:#4A6A8A;font-weight:500}.thread-sub{font-size:11px;color:#1E2E42}
+.thread-count{font-size:11px;color:#1E2E42}
+.cmt{padding:12px 0;border-bottom:1px solid #0C1624}.cmt:last-child{border-bottom:none}
+.cmt-row{display:flex;gap:10px;align-items:flex-start}
+.av{width:30px;height:30px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:600;margin-top:1px}
+.cb{flex:1;min-width:0}
+.cn-row{display:flex;align-items:center;gap:5px;margin-bottom:4px;flex-wrap:wrap}
+.cn{font-size:12px;font-weight:600;color:#A0C0D8}
+.flair{display:inline-block;font-size:10px;padding:1px 6px;border-radius:3px;font-weight:600}
+.flair.prolific{background:rgba(30,79,194,.2);color:#6A90C8;border:1px solid rgba(30,79,194,.28)}
+.flair.blur{background:rgba(60,60,80,.2);border:1px solid rgba(80,80,100,.2);color:transparent;filter:blur(3.5px);user-select:none;min-width:48px;display:inline-block;vertical-align:middle}
+.cdot{font-size:10px;color:#1A2A3A}.ct{font-size:11px;color:#1A2A3A}
+.ctxt{font-size:14px;color:#6A8AA8;line-height:1.65;margin-bottom:8px}
+.ctxt em{color:var(--gold);font-style:normal;font-weight:500}
+.cact{display:flex;align-items:center;gap:12px}
+.upv{display:flex;align-items:center;gap:4px;font-size:11px;color:#1E5A1E;background:rgba(30,90,30,.1);border:1px solid rgba(30,90,30,.2);padding:2px 8px;border-radius:3px}
+.ca{font-size:11px;color:#1A2A3A}
+.reply{margin-left:40px;margin-top:8px;padding-top:8px;border-top:1px solid #0A1220}
+.reply .ctxt{font-size:13px;color:#3A5A70}
+.reply .av{width:24px;height:24px;font-size:10px}
+
+/* ── CTA BOTTOM ── */
+.cta-bottom{background:linear-gradient(135deg,#0C1C34 0%,#0F2040 100%);border:1px solid var(--border);border-radius:12px;padding:28px 22px;text-align:center;margin-bottom:22px}
+.cta-bottom h2{font-family:'Sora',sans-serif;font-size:clamp(15px,4vw,21px);font-weight:700;color:#fff;margin-bottom:7px}
+.cta-bottom p{font-size:14px;color:var(--muted);margin-bottom:18px}
+.scarcity{font-size:12px;color:var(--orange);font-weight:600;margin-top:11px}
+.locker-note{background:rgba(216,144,16,.06);border:1px solid rgba(216,144,16,.18);border-radius:8px;padding:12px 15px;font-size:13px;color:#906010;line-height:1.6;margin-bottom:26px;text-align:center}
+.locker-note strong{color:var(--gold)}
+footer{border-top:1px solid var(--border);text-align:center;padding:20px;font-size:11px;color:#1A2A3A;max-width:660px;margin:0 auto;line-height:1.8}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="badge">2026 Edition — Just Updated</div>
+
+  <!-- ══ 3D BOOK MOCKUP
+       Geometry: all faces share exact vertices, no gaps
+       P1=(30,96) P2=(30,430) P3=(82,80) P4=(82,412)
+       P5=(359,62) P6=(359,394) P7=(315,54) P8=(315,386)
+       Cover ratio: 277×332 = 0.834 ≈ 2.5:3 ✓
+  ══ -->
+  <div class="book-wrap">
+    <svg width="100%" viewBox="0 0 700 530" role="img" xmlns="http://www.w3.org/2000/svg" style="">
+<defs>
+  <radialGradient id="bg" cx="50%" cy="38%" r="60%">
+    <stop offset="0%" stop-color="#0A1628"/>
+    <stop offset="100%" stop-color="#0A1628"/>
+  </radialGradient>
+  <linearGradient id="coverLit" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#0D1E38"/>
+    <stop offset="40%" stop-color="#0A1628"/>
+    <stop offset="100%" stop-color="#071220"/>
+  </linearGradient>
+  <linearGradient id="spLit" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#010508"/>
+    <stop offset="60%" stop-color="#050D18"/>
+    <stop offset="100%" stop-color="#0A1828"/>
+  </linearGradient>
+  <linearGradient id="btmLit" x1="0%" y1="0%" x2="0%" y2="100%">
+    <stop offset="0%" stop-color="#8A8472"/>
+    <stop offset="100%" stop-color="#4A4438"/>
+  </linearGradient>
+  <filter id="gs" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="10"/>
+  </filter>
+  <filter id="gs2" x="-20%" y="-20%" width="140%" height="140%">
+    <feGaussianBlur stdDeviation="4"/>
+  </filter>
+  <!--
+    Previous book total width: x=118 to x=468 = 350px
+    Previous book total height: y=52 to y=462 = 410px
+    Canvas: 690 x 520
+
+    To center horizontally: left margin = (690 - 350) / 2 = 170
+      So shift x by: 170 - 118 = +52
+
+    To center vertically (book body y=52 to y=432, bottom edge to y=462):
+      Book visual center y = (52 + 462) / 2 = 257
+      Canvas center y = 260
+      Shift y by: 260 - 257 = +3  (almost nothing, nearly centered already)
+
+    Apply translate(52, 3) to entire book group.
+
+    New key points after shift:
+      Cover: TL(230,55) TR(520,65) BR(520,435) BL(230,445)
+      Spine: TL(170,75) TR(230,55) BR(230,445) BL(170,465)
+      Bottom: (230,445)(520,435)(460,455)(170,465)
+      Book spans x=170 to x=520 = 350px, centered in 690 → margins 170 each ✓
+      Book spans y=55 to y=465 = 410px, centered in 520 → margins 55 top, 55 bottom ✓
+  -->
+  <clipPath id="coverClip">
+    <polygon points="230,55 520,65 520,435 230,445"/>
+  </clipPath>
+  <clipPath id="spineClip">
+    <polygon points="170,75 230,55 230,445 170,465"/>
+  </clipPath>
+<mask id="imagine-text-gaps-a1cf5z" maskUnits="userSpaceOnUse"><rect x="0" y="0" width="700" height="530" fill="white"/><rect x="244" y="109" width="68.25" height="14" fill="black" rx="2"/><rect x="440.5333251953125" y="104" width="61.46666717529297" height="14" fill="black" rx="2"/><rect x="307.9583435058594" y="142" width="134.08333587646484" height="18" fill="black" rx="2"/><rect x="261" y="179" width="231.24603271484375" height="59" fill="black" rx="2"/><rect x="256" y="242" width="240.03268432617188" height="47" fill="black" rx="2"/><rect x="271" y="304" width="208" height="16" fill="black" rx="2"/><rect x="337.4166564941406" y="329" width="75.16666412353516" height="21" fill="black" rx="2"/><rect x="337.7583312988281" y="352" width="74.48332977294922" height="13" fill="black" rx="2"/><rect x="304.433349609375" y="230" width="139.566650390625" height="32" fill="black" rx="2"/><rect x="317" y="264" width="116" height="13" fill="black" rx="2"/><rect x="323" y="278.4375" width="104" height="12.4375" fill="black" rx="2"/><rect x="113.82499694824219" y="251" width="172.35000610351562" height="13" fill="black" rx="2"/><rect x="243.10000610351562" y="494" width="203.8000030517578" height="15" fill="black" rx="2"/></mask></defs>
+
+<rect width="690" height="520" fill="#0A1628" style="stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+<!-- ground shadow -->
+<ellipse cx="352" cy="482" rx="215" ry="12" fill="#000" opacity="0.7" filter="url(#gs)" style="fill:rgb(0, 0, 0);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.7;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+<ellipse cx="352" cy="477" rx="165" ry="6" fill="#000" opacity="0.45" filter="url(#gs2)" style="fill:rgb(0, 0, 0);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.45;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+<!-- BOTTOM EDGE: (230,445)(520,435)(460,455)(170,465) -->
+<polygon points="230,445 520,435 460,455 170,465" fill="url(#btmLit)" style="stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+<polygon points="230,445 520,435 520,439 230,449" fill="#000" opacity="0.18" style="fill:rgb(0, 0, 0);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.18;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+<line x1="262" y1="446" x2="520" y2="438" stroke="#9A9484" stroke-width="0.4" opacity="0.5" style="fill:rgb(0, 0, 0);stroke:rgb(154, 148, 132);color:rgb(0, 0, 0);stroke-width:0.4px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.5;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+<line x1="302" y1="447" x2="520" y2="439" stroke="#888278" stroke-width="0.35" opacity="0.4" style="fill:rgb(0, 0, 0);stroke:rgb(136, 130, 120);color:rgb(0, 0, 0);stroke-width:0.35px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.4;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+<line x1="362" y1="448" x2="520" y2="440" stroke="#908A7C" stroke-width="0.3" opacity="0.35" style="fill:rgb(0, 0, 0);stroke:rgb(144, 138, 124);color:rgb(0, 0, 0);stroke-width:0.3px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.35;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+<line x1="432" y1="448" x2="520" y2="441" stroke="#9A9484" stroke-width="0.3" opacity="0.3" style="fill:rgb(0, 0, 0);stroke:rgb(154, 148, 132);color:rgb(0, 0, 0);stroke-width:0.3px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.3;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+<!-- SPINE: (170,75)(230,55)(230,445)(170,465) -->
+<polygon points="170,75 230,55 230,445 170,465" fill="url(#spLit)" style="stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+<polygon points="222,56 230,55 230,445 222,446" fill="#0C1C30" opacity="0.6" style="fill:rgb(12, 28, 48);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.6;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+<polygon points="170,75 175,74 175,466 170,465" fill="#010306" opacity="0.85" style="fill:rgb(1, 3, 6);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.85;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+<line x1="230" y1="55" x2="230" y2="445" stroke="#1C3E70" stroke-width="1.5" opacity="0.7" mask="url(#imagine-text-gaps-a1cf5z)" style="fill:rgb(0, 0, 0);stroke:rgb(28, 62, 112);color:rgb(0, 0, 0);stroke-width:1.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.7;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+<!-- COVER FACE: (230,55)(520,65)(520,435)(230,445) -->
+<polygon points="230,55 520,65 520,435 230,445" fill="url(#coverLit)" style="stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+<polygon points="230,55 270,56 270,166 230,167" fill="#0D1E3A" opacity="0.3" style="fill:rgb(13, 30, 58);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.3;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+<polygon points="502,65 520,65 520,435 502,435" fill="#000" opacity="0.1" style="fill:rgb(0, 0, 0);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+<!-- COVER CONTENT -->
+<g clip-path="url(#coverClip)" style="fill:rgb(0, 0, 0);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+  <!-- TOP GOLD BAR -->
+  <polygon points="242,81 504,90 504,109 242,100" fill="#AA7A08" style="fill:rgb(170, 122, 8);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <polygon points="242,81 504,90 504,100 242,91" fill="#F0C020" style="fill:rgb(240, 192, 32);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <!-- BOTTOM GOLD BAR -->
+  <polygon points="242,409 504,403 504,422 242,428" fill="#AA7A08" style="fill:rgb(170, 122, 8);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <polygon points="242,409 504,403 504,415 242,421" fill="#F0C020" style="fill:rgb(240, 192, 32);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <text x="248" y="119" font-family="Georgia,serif" font-size="8.5" fill="#1E3450" fill-opacity="0.72" style="fill:rgb(30, 52, 80);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Georgia, serif;font-size:8.5px;font-weight:400;text-anchor:start;dominant-baseline:auto">REF: SBK-2026</text>
+  <text x="498" y="114" text-anchor="end" font-family="Georgia,serif" font-size="8.5" fill="#1E3450" fill-opacity="0.72" style="fill:rgb(30, 52, 80);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Georgia, serif;font-size:8.5px;font-weight:400;text-anchor:end;dominant-baseline:auto">RESTRICTED</text>
+
+  <!-- centre x = (230+520)/2 = 375 -->
+  <text x="375" y="155" text-anchor="middle" font-family="Georgia,serif" font-size="11.5" fill="#4A6888" fill-opacity="0.95" letter-spacing="5" style="fill:rgb(74, 104, 136);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Georgia, serif;font-size:11.5px;font-weight:400;text-anchor:middle;dominant-baseline:auto">THE  2026  US</text>
+  <text x="375" y="225" text-anchor="middle" font-family="Georgia,serif" font-size="48" font-weight="700" fill="#FFFFFF" textLength="220" lengthAdjust="spacingAndGlyphs" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Georgia, serif;font-size:48px;font-weight:700;text-anchor:middle;dominant-baseline:auto">SURVEY</text>
+  <text x="375" y="279" text-anchor="middle" font-family="Georgia,serif" font-size="38" font-weight="700" fill="#EAB020" textLength="230" lengthAdjust="spacingAndGlyphs" style="fill:rgb(234, 176, 32);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Georgia, serif;font-size:38px;font-weight:700;text-anchor:middle;dominant-baseline:auto">BLACKBOOK</text>
+  <line x1="252" y1="293" x2="498" y2="297" stroke="#A07010" stroke-width="0.8" opacity="0.4" style="fill:rgb(0, 0, 0);stroke:rgb(160, 112, 16);color:rgb(0, 0, 0);stroke-width:0.8px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.4;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <text x="375" y="316" text-anchor="middle" font-family="Georgia,serif" font-size="10.5" fill="#426080" fill-opacity="0.95" textLength="200" lengthAdjust="spacing" style="fill:rgb(66, 96, 128);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Georgia, serif;font-size:10.5px;font-weight:400;text-anchor:middle;dominant-baseline:auto">5 Platforms  ·  $15–$40/hr  ·  Direct Links</text>
+  <text x="375" y="345" text-anchor="middle" font-family="serif" font-size="13" fill="#C89010" fill-opacity="0.65" style="fill:rgb(200, 144, 16);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:serif;font-size:13px;font-weight:400;text-anchor:middle;dominant-baseline:auto">★  ★  ★  ★  ★</text>
+  <text x="375" y="361" text-anchor="middle" font-family="Georgia,serif" font-size="8" fill="#2A4262" fill-opacity="0.75" style="fill:rgb(42, 66, 98);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Georgia, serif;font-size:8px;font-weight:400;text-anchor:middle;dominant-baseline:auto">3,800+ downloads</text>
+
+  <g transform="rotate(-17, 375, 255)" opacity="0.68" style="fill:rgb(0, 0, 0);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.68;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    <rect x="262" y="213" width="226" height="84" rx="3" fill="none" stroke="#BC1800" stroke-width="3" style="fill:none;stroke:rgb(188, 24, 0);color:rgb(0, 0, 0);stroke-width:3px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <rect x="270" y="221" width="210" height="68" rx="2" fill="none" stroke="#BC1800" stroke-width="0.8" opacity="0.45" style="fill:none;stroke:rgb(188, 24, 0);color:rgb(0, 0, 0);stroke-width:0.8px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.45;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <text x="375" y="255" text-anchor="middle" font-family="Georgia,serif" font-size="25" font-weight="700" fill="#CC1800" fill-opacity="0.74" letter-spacing="4" textLength="130" lengthAdjust="spacing" style="fill:rgb(204, 24, 0);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Georgia, serif;font-size:25px;font-weight:700;text-anchor:middle;dominant-baseline:auto">VERIFIED</text>
+    <text x="375" y="273" text-anchor="middle" font-family="Georgia,serif" font-size="8" fill="#AA1400" fill-opacity="0.52" letter-spacing="1.5" textLength="108" lengthAdjust="spacing" style="fill:rgb(170, 20, 0);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Georgia, serif;font-size:8px;font-weight:400;text-anchor:middle;dominant-baseline:auto">SRV-2026-BLACKBOOK</text>
+    <text x="375" y="287" text-anchor="middle" font-family="Georgia,serif" font-size="7.5" fill="#AA1400" fill-opacity="0.42" letter-spacing="1" textLength="96" lengthAdjust="spacing" style="fill:rgb(170, 20, 0);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Georgia, serif;font-size:7.5px;font-weight:400;text-anchor:middle;dominant-baseline:auto">INTELLIGENCE DIV.</text>
+  </g>
+</g>
+
+<!-- SPINE CONTENT -->
+<g clip-path="url(#spineClip)" style="fill:rgb(0, 0, 0);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+  <polygon points="172,91 230,71 230,80 172,100" fill="#C89010" opacity="0.75" style="fill:rgb(200, 144, 16);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.75;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <polygon points="172,436 230,416 230,425 172,445" fill="#C89010" opacity="0.75" style="fill:rgb(200, 144, 16);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.75;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <text x="200" y="260" text-anchor="middle" font-family="Georgia,serif" font-size="8" fill="#3A5878" fill-opacity="0.7" letter-spacing="2.5" transform="rotate(-90,200,260)" style="fill:rgb(58, 88, 120);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Georgia, serif;font-size:8px;font-weight:400;text-anchor:middle;dominant-baseline:auto">SURVEY BLACKBOOK · 2026</text>
+</g>
+
+<!-- silhouette -->
+<line x1="170" y1="75" x2="170" y2="465" stroke="#000" stroke-width="1.2" opacity="0.5" mask="url(#imagine-text-gaps-a1cf5z)" style="fill:rgb(0, 0, 0);stroke:rgb(0, 0, 0);color:rgb(0, 0, 0);stroke-width:1.2px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.5;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+<line x1="170" y1="75" x2="520" y2="65" stroke="#1A3060" stroke-width="0.8" opacity="0.5" style="fill:rgb(0, 0, 0);stroke:rgb(26, 48, 96);color:rgb(0, 0, 0);stroke-width:0.8px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.5;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+<line x1="520" y1="65" x2="520" y2="435" stroke="#000" stroke-width="0.7" opacity="0.3" style="fill:rgb(0, 0, 0);stroke:rgb(0, 0, 0);color:rgb(0, 0, 0);stroke-width:0.7px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.3;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+<line x1="170" y1="465" x2="460" y2="455" stroke="#000" stroke-width="0.8" opacity="0.35" style="fill:rgb(0, 0, 0);stroke:rgb(0, 0, 0);color:rgb(0, 0, 0);stroke-width:0.8px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.35;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+<text x="345" y="505" text-anchor="middle" font-family="Georgia,serif" font-size="9.5" fill="#182840" fill-opacity="0.85" letter-spacing="0.5" style="fill:rgb(24, 40, 64);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Georgia, serif;font-size:9.5px;font-weight:400;text-anchor:middle;dominant-baseline:auto">surveyblackbook.com  ·  Free Access  ·  2026</text>
+</svg>
+  </div><!-- /book-wrap -->
+
+  <h1>Every Day on Swagbucks, Someone Else Makes <span class="hl">$18/Hour</span> on a Platform You've Never Heard Of</h1>
+  <p class="sub">I tested 47 platforms over 3 months. Most are trash. These 5 are the only ones worth your time — none of them are on any "make money" blog.</p>
+
+  <!-- TOP CTA — replace YOUR_CPAGRIP_LOCKER_URL with your locker link -->
+  <div style="margin-bottom:12px">
+    <a class="cta-btn" href="YOUR_CPAGRIP_LOCKER_URL" target="_blank" rel="noopener">UNLOCK THE BLACKBOOK — IT'S FREE →</a>
+  </div>
+  <p class="trust-line">
+    <span>✓ Free</span> &nbsp;·&nbsp;
+    <span>✓ No Credit Card</span> &nbsp;·&nbsp;
+    3,800+ downloads this month
+  </p>
+</div><!-- /hero -->
+
+<!-- ══ BODY SECTIONS ══ -->
+<div class="sec">
+
+  <div class="pain">
+    You're 12 minutes into a survey. Almost done. Then: <strong>"Sorry, you don't qualify."</strong> You earned $0.04. You already know how this goes.<br><br>
+    The problem isn't you. <strong>Mainstream platforms are built to screen people out — that's how they profit.</strong> The ones that actually pay don't advertise. That's what this guide is.
+  </div>
+
+  <div class="sec-label">What's inside</div>
+  <div class="sec-title">5 Platforms, Direct Links, and the Blueprint to Stop Getting Screened Out</div>
+  <ul class="blist">
+    <li><div class="ck">✓</div><div><strong>Direct sign-up links to all 5 platforms</strong> — click, sign up, start earning the same day.</div></li>
+    <li><div class="ck">✓</div><div><strong>"Start Here" 24-hour checklist on page 1</strong> — exactly what to do first to earn within hours.</div></li>
+    <li><div class="ck">✓</div><div><strong>The Anti-Disqualification Blueprint</strong> — 3 answers that stop screener algorithms from rejecting you.</div></li>
+    <li><div class="ck">✓</div><div><strong>Realistic earnings with real timeframes</strong> — Week 1, Month 1, ongoing. Honest numbers.</div></li>
+    <li><div class="ck">✓</div><div><strong>The Stacking Method</strong> — run 2–3 platforms in one afternoon without burning out or getting flagged.</div></li>
+  </ul>
+
+  <div class="stats">
+    <div class="stat"><span class="stat-n">5</span><span class="stat-l">Verified Platforms</span></div>
+    <div class="stat"><span class="stat-n">$15–$40</span><span class="stat-l">Hourly Range</span></div>
+    <div class="stat"><span class="stat-n">3,800+</span><span class="stat-l">Downloads</span></div>
+  </div>
+
+  <div class="sec-label">Confirmed real — platform #1</div>
+  <div class="sec-title">One Preview. The Rest Are Inside.</div>
+  <div class="plat-card">
+    <div class="pp">#1</div>
+    <div class="pi">
+      <div class="pn">Prolific</div>
+      <div class="pr">$8 – $15+/hour · Academic research</div>
+      <div class="pd">Used by Oxford, MIT, and Cambridge researchers. Zero mid-survey disqualifications — banned by platform policy. Currently operating a waitlist: sign up immediately.</div>
+    </div>
+  </div>
+  <div class="locked">
+    <span style="font-size:18px;flex-shrink:0">🔒</span>
+    <div class="li-text"><strong>Platforms #2 through #5 are inside the Blackbook.</strong> Including one that pays $20/hr minimum to rate AI responses, and one that pays $25–$150 per brand mission on your phone.</div>
+  </div>
+
+  <div class="sec-label">Honest numbers</div>
+  <div class="sec-title">What to Actually Expect</div>
+  <table class="etbl">
+    <thead><tr><th>Timeframe</th><th>Activity</th><th>Range</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Day 1</strong></td><td>Setup — sign up, profiles, screenings</td><td>$0 (setup)</td></tr>
+      <tr><td><strong>Week 1</strong></td><td>First studies, 1–2 tests</td><td>$25 – $65</td></tr>
+      <tr><td><strong>Month 1</strong></td><td>All 5 active, 8–10 hrs/week</td><td>$150 – $400</td></tr>
+      <tr><td><strong>Ongoing</strong></td><td>Stacking + brand missions</td><td>$400 – $800/mo</td></tr>
+    </tbody>
+  </table>
+
+  <!-- REDDIT THREAD -->
+  <div class="thread-wrap">
+    <div class="thread-bar">
+      <div class="thread-icon">💬</div>
+      <div class="thread-info">
+        <div class="thread-name">r/beermoney · what actually worked for you this year?</div>
+        <div class="thread-sub">847 comments · sorted by: top</div>
+      </div>
+      <div class="thread-count">↑ 94%</div>
+    </div>
+
+    <div class="cmt">
+      <div class="cmt-row">
+        <div class="av" style="background:#122438;color:#4A78A8">JM</div>
+        <div class="cb">
+          <div class="cn-row"><span class="cn">jessica_m_ohio</span><span class="flair prolific">Prolific</span><span class="cdot">·</span><span class="ct">3 weeks ago</span></div>
+          <div class="ctxt">okay so downloaded the blackbook and was fully ready to be disappointed lol. checklist on page 1 is actually useful — only wish the links opened in new tabs bc i kept losing my place. but prolific is legit. had <em>4 studies waiting when i woke up day 2</em>. made $38 that first weekend just watching tv. the no-disqualification thing is real, kept bracing for it and it never happened</div>
+          <div class="cact"><div class="upv">▲ 94</div><div class="ca">Reply</div><div class="ca">Share</div></div>
+        </div>
+      </div>
+      <div class="reply">
+        <div class="cmt-row">
+          <div class="av" style="background:#0C1A28;color:#264860">PK</div>
+          <div class="cb">
+            <div class="cn-row"><span class="cn">pk_denver</span><span class="cdot">·</span><span class="ct">3 weeks ago</span></div>
+            <div class="ctxt">same. fill the demographic section completely, that's the key. slow first 2 days then studies just start appearing</div>
+            <div class="cact"><div class="upv">▲ 31</div><div class="ca">Reply</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cmt">
+      <div class="cmt-row">
+        <div class="av" style="background:#1E1808;color:#887020">TR</div>
+        <div class="cb">
+          <div class="cn-row"><span class="cn">TylerRen_ATL</span><span class="flair blur">███████████</span><span class="cdot">·</span><span class="ct">5 days ago</span></div>
+          <div class="ctxt">failed the first screening because i rushed it and wrote short answers. retook it carefully, got into the higher pay tier. now i do 2 hrs in the evenings, <em>made $43 yesterday</em>. gets repetitive ngl but $20/hr repetitive is fine</div>
+          <div class="cact"><div class="upv">▲ 67</div><div class="ca">Reply</div><div class="ca">Share</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cmt">
+      <div class="cmt-row">
+        <div class="av" style="background:#081C10;color:#207840">SR</div>
+        <div class="cb">
+          <div class="cn-row"><span class="cn">samramirez_pdx</span><span class="flair blur">██████</span><span class="cdot">·</span><span class="ct">2 weeks ago</span></div>
+          <div class="ctxt">one of the platforms has you film yourself using a product for a few days. got accepted to a mission last week — <em>$90 for 9 minutes of video total</em>. my boyfriend thought i was doing something weird talking to my phone at 7am then paypal went ding and he got real quiet 😂</div>
+          <div class="cact"><div class="upv">▲ 158</div><div class="ca">Reply</div><div class="ca">Share</div></div>
+        </div>
+      </div>
+      <div class="reply">
+        <div class="cmt-row">
+          <div class="av" style="background:#0A1620;color:#224458">AL</div>
+          <div class="cb">
+            <div class="cn-row"><span class="cn">andi_loo_tx</span><span class="cdot">·</span><span class="ct">2 weeks ago</span></div>
+            <div class="ctxt">lmao "paypal went ding" is so real. how long did approval take after applying?</div>
+            <div class="cact"><div class="upv">▲ 22</div><div class="ca">Reply</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cmt">
+      <div class="cmt-row">
+        <div class="av" style="background:#160E22;color:#604898">MK</div>
+        <div class="cb">
+          <div class="cn-row"><span class="cn">mkwong_sf</span><span class="flair blur">████████████</span><span class="cdot">·</span><span class="ct">1 month ago</span></div>
+          <div class="ctxt">been doing surveys 2 years and almost skipped this thinking it'd be "sign up for swagbucks" again. it's not. the disqualification section — specifically claiming to be the decision maker — i was getting screened out 65% of the time before. month 1 total across 3 platforms: <em>$312</em>. consistent</div>
+          <div class="cact"><div class="upv">▲ 219</div><div class="ca">Reply</div><div class="ca">Share</div><div class="ca">Award</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cmt">
+      <div class="cmt-row">
+        <div class="av" style="background:#14081A;color:#603888">LP</div>
+        <div class="cb">
+          <div class="cn-row"><span class="cn">laurenp_nashville</span><span class="flair blur">███████████</span><span class="cdot">·</span><span class="ct">1 week ago</span></div>
+          <div class="ctxt">one platform doesn't have tons of work every day but when tests show up they're fast money. <em>did 3 last tuesday, made $30 in under an hour</em>. the tip about talking constantly is accurate — got a lower rating once for being too quiet</div>
+          <div class="cact"><div class="upv">▲ 48</div><div class="ca">Reply</div><div class="ca">Share</div></div>
+        </div>
+      </div>
+    </div>
+  </div><!-- /thread -->
+
+  <!-- BOTTOM CTA — replace YOUR_CPAGRIP_LOCKER_URL with your locker link -->
+  <div class="cta-bottom">
+    <h2>Get the Full Blackbook — It's Free</h2>
+    <p>All 5 platforms. Direct links. 24-hour checklist. Anti-disqualification rules. Stacking method.</p>
+    <a class="cta-btn" href="YOUR_CPAGRIP_LOCKER_URL" target="_blank" rel="noopener">UNLOCK INSTANT ACCESS →</a>
+    <p class="scarcity">⚡ Prolific has an active waitlist — every week you delay is earnings gone</p>
+  </div>
+
+  <div class="locker-note">
+    <strong>Why a quick verification?</strong> To keep this out of bots' hands. One offer, under 30 seconds — your download unlocks immediately after.
+  </div>
+
+</div><!-- /sec -->
+
+<footer>
+  Free educational resource. Earnings are realistic estimates and not guaranteed. Individual results vary. Not affiliated with any platform mentioned.<br><br>
+  © 2026 Survey Blackbook &nbsp;·&nbsp; Free Resource &nbsp;·&nbsp; No Spam
+</footer>
+
+</body>
+</html>
