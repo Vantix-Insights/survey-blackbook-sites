@@ -81,7 +81,7 @@ body{background:var(--navy);color:var(--text);font-family:'Inter',sans-serif;lin
 .bk{flex-shrink:0;width:18px;height:18px;background:rgba(255,107,53,.15);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--orange);font-size:10px;margin-top:2px}
 .bonus-list li strong{color:#fff}
 
-/* ── SURVEYS2CASH BRIDGE CARD ── */
+/* ── SURVEYS2CASH BRIDGE CARD (UPDATED FROM PDF) ── */
 .surveys2cash-card{background:linear-gradient(135deg,#0E1E0A 0%,#0D2010 100%);border:1px solid #1A4028;border-top:3px solid var(--green);border-radius:12px;padding:26px 22px;margin-bottom:28px}
 .s2c-eyebrow{font-family:'Sora',sans-serif;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#4ADE80;margin-bottom:12px}
 .s2c-title{font-family:'Sora',sans-serif;font-size:clamp(18px,4.5vw,24px);font-weight:800;color:#fff;line-height:1.2;margin-bottom:16px}
@@ -107,14 +107,7 @@ body{background:var(--navy);color:var(--text);font-family:'Inter',sans-serif;lin
 /* ── FOOTER ── */
 .ty-footer{text-align:center;font-size:11px;color:#1A2A3A;margin-top:16px;line-height:1.8}
 
-/* ══ BREVO FORM THEME OVERRIDE ══
-   Forces all Brevo-injected elements to match
-   the Survey Blackbook dark navy / orange palette.
-   Uses !important throughout to win specificity
-   wars against Brevo's own stylesheet.
-   ══════════════════════════════════════════════ */
-
-/* Kill Brevo's outer grey/white page background */
+/* ══ BREVO FORM THEME OVERRIDE (unchanged) ══ */
 .sib-form,
 .sib-form > div,
 #sib-form-container {
@@ -124,8 +117,6 @@ body{background:var(--navy);color:var(--text);font-family:'Inter',sans-serif;lin
   max-width: 100% !important;
   text-align: left !important;
 }
-
-/* Inner container — the box that has Brevo's dark border by default */
 #sib-container {
   background: transparent !important;
   border: none !important;
@@ -134,13 +125,9 @@ body{background:var(--navy);color:var(--text);font-family:'Inter',sans-serif;lin
   max-width: 100% !important;
   text-align: left !important;
 }
-
-/* Remove Brevo's outer EFF2F7 page-level background */
 body .sib-form[style] {
   background-color: transparent !important;
 }
-
-/* Label above input */
 #sib-container label.entry__label {
   font-family: 'Sora', sans-serif !important;
   font-size: 10px !important;
@@ -152,8 +139,6 @@ body .sib-form[style] {
   display: block !important;
   text-align: left !important;
 }
-
-/* Email input field */
 #sib-container input#EMAIL,
 #sib-container input.input {
   background: #0A1424 !important;
@@ -177,16 +162,12 @@ body .sib-form[style] {
   border-color: #2A5090 !important;
   box-shadow: none !important;
 }
-
-/* Helper / spec text below input */
 #sib-container label.entry__specification {
   font-size: 12px !important;
   color: #22C55E !important;
   margin-top: 4px !important;
   display: block !important;
 }
-
-/* Submit button */
 #sib-container button.sib-form-block__button,
 #sib-container .sib-form-block__button-with-loader,
 #sib-container button[type="submit"] {
@@ -211,13 +192,9 @@ body .sib-form[style] {
 #sib-container button[type="submit"]:hover {
   background: #E5551F !important;
 }
-
-/* The sib-form-block that wraps the button — remove left text-align */
 .sib-form-block[style*="text-align: left"] {
   text-align: left !important;
 }
-
-/* Padding overrides on inner divs Brevo uses */
 #sib-container .sib-form-block,
 #sib-container .sib-input {
   padding: 0 !important;
@@ -225,8 +202,6 @@ body .sib-form[style] {
 #sib-container > form > div[style*="padding: 8px 0"] {
   padding: 6px 0 !important;
 }
-
-/* Permanently suppress error panel — never show it under any condition */
 #error-message,
 #error-message.sib-form-message-panel {
   display: none !important;
@@ -238,11 +213,6 @@ body .sib-form[style] {
   border: none !important;
   pointer-events: none !important;
 }
-
-/* Success panel — hidden by the :where(.sib-form-message-panel){display:none}
-   rule at the top of the page. JS sets successEl.style.display='block' to
-   reveal it — inline styles beat :where() without needing !important.
-   Do NOT add display:none !important here — that would block JS from showing it. */
 #success-message,
 #success-message.sib-form-message-panel {
   background: rgba(34,197,94,.08) !important;
@@ -260,8 +230,6 @@ body .sib-form[style] {
 #success-message .sib-form-message-panel__inner-text {
   color: #22C55E !important;
 }
-
-/* Inline field validation error */
 #sib-container label.entry__error {
   color: #FF6B35 !important;
   background: transparent !important;
@@ -270,11 +238,7 @@ body .sib-form[style] {
   padding: 4px 0 0 !important;
   border-radius: 0 !important;
 }
-
-/* Spinner icon inside button — keep it visible */
 #sib-container .sib-hide-loader-icon { display: none; }
-
-/* Hidden anti-spam field — ensure it stays invisible */
 .input--hidden { display: none !important; }
 </style>
 </head>
@@ -296,8 +260,6 @@ body .sib-form[style] {
     <a href="YOUR_GOOGLE_DRIVE_PDF_LINK" class="dl-btn" target="_blank">⬇ Download the Blackbook — Free</a>
   </div>
 
-
-
   <div class="or-divider">
     <div class="or-line"></div>
     <div class="or-text">WHILE YOU HAVE IT OPEN — ONE FREE BONUS</div>
@@ -317,46 +279,18 @@ body .sib-form[style] {
       <li><div class="bk">→</div><div>The <strong>morning routine</strong> that stacks all 5 platforms in 45 minutes</div></li>
     </ul>
 
-    <!-- ══ BREVO EMBEDDED FORM ══════════════════════════════════════
-         HOW THIS WORKS:
-         • When the user types their email and clicks the button,
-           the browser POSTs directly to Brevo's servers.
-         • Brevo adds the email to your list and triggers any
-           automation you set up (e.g. send the cheat sheet).
-         • No API key needed. No backend. Zero configuration.
-
-         HOW BREVO SENDS THE CHEAT SHEET EMAIL AUTOMATICALLY:
-         1. In Brevo → Automations → Create automation
-         2. Trigger: "Contact added to a list"
-            → choose the list this form subscribes to
-         3. Action: "Send an email"
-            → design your cheat-sheet email here
-            → subject: Your Week 1 Fast-Start Cheat Sheet
-         4. Activate the automation. Done.
-            Every new subscriber gets the email automatically.
-         ══════════════════════════════════════════════════════════ -->
-
-    <!-- BEGIN BREVO FORM -->
+    <!-- BEGIN BREVO FORM (unchanged) -->
     <div class="sib-form" style="text-align:center;background-color:transparent;">
       <div id="sib-form-container" class="sib-form-container">
-
-        <!--
-          Error panel: kept in the DOM (Brevo's JS requires the element to exist
-          with id="error-message") but force-hidden via inline style AND CSS.
-          It will never be visible to the user under any circumstance.
-        -->
         <div id="error-message" class="sib-form-message-panel" style="display:none!important;visibility:hidden!important;height:0!important;overflow:hidden!important;padding:0!important;margin:0!important;border:none!important;" aria-hidden="true">
           <div class="sib-form-message-panel__text">
             <span class="sib-form-message-panel__inner-text">Please check your email address and try again.</span>
           </div>
         </div>
-
-        <!-- The form itself — POSTs directly to Brevo servers -->
         <div id="sib-container" class="sib-container--large sib-container--vertical" style="max-width:100%;text-align:center;background-color:transparent;border-width:0;direction:ltr">
           <form id="sib-form" method="POST"
             action="https://e891c66b.sibforms.com/serve/MUIFAKowwaATua0hsXgN7GfzM8R5GzCAgGffO4ZMruRudxairyrl_QKGpWnKjm9eHjh3EppQ64N-jlim8CfdZu8HddWX8WjDZ4vr2CGARyazpRxLpgU-Mc8zf2fkHJzTkM3lMhNLHvBLxWDmfVz0fzy2VxjmIjqIQWMIwuzI-_eCc8F6cEW_vppY11Cg_FkjKtZAJSbkWEjk_rGdRw=="
             data-type="subscription">
-
             <div style="padding:4px 0 8px;">
               <div class="sib-input sib-form-block">
                 <div class="form__entry entry_block">
@@ -370,12 +304,10 @@ body .sib-form[style] {
                     </div>
                   </div>
                   <label class="entry__error entry__error--primary" style="font-family:Helvetica,sans-serif;font-size:16px;text-align:left;color:#661d1d;background-color:#ffeded;border-color:#ff4949;border-radius:3px;"></label>
-                  <!-- Trust copy: confirms the value received, removes fear of inbox clutter -->
                   <label class="entry__specification" style="font-family:'Inter',sans-serif;font-size:12px;text-align:left;color:#22C55E;">✓ Just the cheat sheet — lands in your inbox, nothing else ever follows.</label>
                 </div>
               </div>
             </div>
-
             <div style="padding:4px 0 0;">
               <div class="sib-form-block" style="text-align:left;">
                 <button class="sib-form-block__button sib-form-block__button-with-loader"
@@ -388,21 +320,11 @@ body .sib-form[style] {
                 </button>
               </div>
             </div>
-
-            <!-- Anti-spam honeypot (required by Brevo) -->
             <input type="text" name="email_address_check" value="" class="input--hidden">
             <input type="hidden" name="locale" value="en">
             <input type="hidden" name="html_type" value="simple">
-
           </form>
         </div>
-
-        <!--
-          Success panel: placed AFTER the form in the DOM so it appears
-          below the button when Brevo's JS shows it on successful submission.
-          Hidden by default via :where(.sib-form-message-panel){display:none}
-          at the top of the page — Brevo's JS removes that to reveal it.
-        -->
         <div id="success-message" class="sib-form-message-panel">
           <div class="sib-form-message-panel__text sib-form-message-panel__text--center">
             <svg viewBox="0 0 512 512" class="sib-icon sib-notification__icon">
@@ -411,52 +333,63 @@ body .sib-form[style] {
             <span class="sib-form-message-panel__inner-text">📬 &nbsp;Cheat sheet is on its way — check your inbox in 2 minutes. If you don't see it, check your spam or junk folder and mark it as not spam.</span>
           </div>
         </div>
-
       </div>
     </div>
     <!-- END BREVO FORM -->
-
   </div><!-- /email-card -->
 
-<!-- ══ SURVEYS2CASH BRIDGE SECTION ══
-       Psychological placement: Reader just unlocked the Blackbook.
-       They know Prolific has a waitlist and Data Annotation needs a screening test.
-       There's a gap — they want to earn RIGHT NOW.
-       We bridge that gap with Surveys2Cash positioned as "while you wait, earn today."
-       This is the moment of maximum motivation + maximum anxiety about waiting.
-  ══ -->
+  <!-- ══ SURVEYS2CASH BRIDGE SECTION (UPDATED WITH GREEN CHECKMARKS AND RED X MARKS) ══ -->
   <div class="surveys2cash-card">
-    <div class="s2c-eyebrow">⏳ Don't Wait for Prolific's Waitlist — Earn Something Today</div>
-    <div class="s2c-title">Most People Make $0 in Week 1.<br>Here's How to Not Be Most People.</div>
+    <div class="s2c-eyebrow">🔥 OFFICIAL PARTNER 🔥</div>
+    <div class="s2c-title">Surveys2Cash: Turn Opinions into Rewards</div>
     <div class="s2c-body">
-      <p>Here's the thing nobody tells you: Prolific will put you on a waitlist. Data Annotation needs 45 minutes of screening. dscout missions take days to open. <strong>You could do everything right and still earn $0 this week</strong> — just because of queue times.</p>
-      <p>There's one platform that starts paying you the same day you register. No waitlist. No screening test. Just sign up and take your first survey today. It won't replace Prolific — but it will fill your wallet while everything else processes.</p>
+      <p><strong>Free to join · No credit card</strong></p>
+      <p>From the official registration: <em>“Survey2Cash is an ad‑supported promotional marketing site. Your information may be shared with partner brands for postal mail & email marketing (unsubscribe anytime).”</em></p>
     </div>
-    <div class="s2c-proof">
-      <div class="s2c-proof-item">
-        <span class="s2c-check">✓</span>
-        <span><strong>No waitlist</strong> — eligible the moment you register</span>
-      </div>
-      <div class="s2c-proof-item">
-        <span class="s2c-check">✓</span>
-        <span><strong>Earn on your first survey today</strong> — same session</span>
-      </div>
-      <div class="s2c-proof-item">
-        <span class="s2c-check">✓</span>
-        <span><strong>Free to join</strong> — no credit card, no catch</span>
-      </div>
-      <div class="s2c-proof-item">
-        <span class="s2c-check">✓</span>
-        <span><strong>US residents only</strong> — this is a real earning platform, not a quiz site</span>
-      </div>
+
+    <!-- Comparison table (as in PDF) – green checkmarks and red X marks added -->
+    <div style="margin: 16px 0; overflow-x: auto;">
+      <table style="width:100%; border-collapse: collapse; font-size: 13px;">
+        <tr style="background: #0A1628; color: white;">
+          <th style="padding: 8px; text-align: left; border: 1px solid #2D4A6A;">✓ IT IS</th>
+          <th style="padding: 8px; text-align: left; border: 1px solid #2D4A6A;">✗ IT ISN'T</th>
+        </tr>
+        <tr>
+          <td style="border: 1px solid #1A4028; padding: 8px;"><span style="color: #22C55E;">✓</span> Free to join — no credit card, no paid tiers</td>
+          <td style="border: 1px solid #1A4028; padding: 8px;"><span style="color: #EF4444;">×</span> Not a get-rich-quick platform</td>
+        </tr>
+        <tr>
+          <td style="border: 1px solid #1A4028; padding: 8px;"><span style="color: #22C55E;">✓</span> Instant access — no waitlist or review period</td>
+          <td style="border: 1px solid #1A4028; padding: 8px;"><span style="color: #EF4444;">×</span> Not a replacement for Prolific or Data Annotation</td>
+        </tr>
+        <tr>
+          <td style="border: 1px solid #1A4028; padding: 8px;"><span style="color: #22C55E;">✓</span> Trusted by thousands of US members</td>
+          <td style="border: 1px solid #1A4028; padding: 8px;"><span style="color: #EF4444;">×</span> Not guaranteed earnings — surveys vary</td>
+        </tr>
+        <tr>
+          <td style="border: 1px solid #1A4028; padding: 8px;"><span style="color: #22C55E;">✓</span> A valid bridge while you wait for premium platforms</td>
+          <td style="border: 1px solid #1A4028; padding: 8px;"><span style="color: #EF4444;">×</span> Not a platform that controls third‑party survey pay</td>
+        </tr>
+      </table>
     </div>
+
+    <div class="s2c-body">
+      <p><strong>How it works (exactly from their page):</strong> Sign up (US resident 18+). Complete the optional questionnaire (not a paying survey, but unlocks offers). View specialized offers from partners – if interested, engage; if not, simply pass. This keeps the site free. Take surveys by completing the questionnaire OR using the “Surveys” link in the navigation.</p>
+      <p><strong>Why Blackbook readers add this:</strong> While you wait for Prolific’s approval or Data Annotation’s test results, Surveys2Cash pays you for your opinions today. Stack it with Cloud Research for a seamless morning routine.</p>
+    </div>
+
     <a href="https://singingfiles.com/show.php?l=0&u=2486035&id=73209" class="s2c-btn" target="_blank" rel="noopener">
-      Start Earning Today on Surveys2Cash →
+      👉 ACCESS SURVEYS2CASH NOW 👈
     </a>
-    <p class="s2c-note">Takes 2 minutes to register. While Prolific processes your account, you'll already be earning.</p>
+    <p class="s2c-note">*As described on the official registration page: ad‑supported, optional offers, data shared with partners (e.g. SpeedyQuate, Medicare Support Hotline). You can skip any offer. Free to join, no purchase required. US residents only.</p>
+    <p style="font-size: 12px; text-align: center; color: #8ABE9A; margin-top: 12px;">Pro stacking strategy: Complete your Surveys2Cash profile, then rotate between Prolific, Cloud Research, and Surveys2Cash for non‑stop earning flow.</p>
+    <div style="background: #1A3A1A; border-radius: 12px; padding: 12px; margin: 16px 0; text-align: center;">
+      <span style="font-size: 13px; font-weight: 700; color: #FFD966;">⏳ DON'T LET WAITLISTS KILL YOUR MOMENTUM</span>
+      <p style="font-size: 12px; color: #E2E8F0; margin-top: 6px;">Prolific can take days to activate. Data Annotation takes 45 minutes of testing. dscout missions need approval. Surveys2Cash is the one platform that pays you <strong>today</strong>. Register now and start your first survey while everything else processes.</p>
+    </div>
   </div>
 
-    <!-- WHAT TO DO NEXT -->
+  <!-- WHAT TO DO NEXT (unchanged) -->
   <div class="next-box">
     <h3>What to Do Right Now (While You Have Momentum)</h3>
     <ul class="next-steps">
@@ -487,13 +420,11 @@ document.addEventListener('DOMContentLoaded', function () {
 
   if (!form || !btn || !successEl || !inputEl) return;
 
-  /* Route the native POST into the hidden iframe — no fetch, no CORS */
   form.setAttribute('target', 'brevo-target');
 
   form.addEventListener('submit', function (e) {
     var email = inputEl.value.trim();
 
-    /* Client-side validation — stop submit if invalid */
     if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
       e.preventDefault();
       inputEl.style.borderColor = '#CC2000';
@@ -505,17 +436,11 @@ document.addEventListener('DOMContentLoaded', function () {
       return;
     }
 
-    /* Valid — let the native POST fire into the iframe */
     inputEl.style.borderColor = '#1A3050';
     if (errorLabel) errorLabel.style.display = 'none';
     btn.disabled = true;
     btn.textContent = 'Sending…';
 
-    /*
-      Brevo processes the form server-side.
-      The iframe load fires when Brevo responds (~1–2 s on good connection).
-      We use that as the "done" signal rather than a timeout guess.
-    */
     document.getElementById('brevo-target').addEventListener('load', function onLoad() {
       this.removeEventListener('load', onLoad);
       if (container) container.style.display = 'none';
@@ -523,7 +448,6 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 
-  /* Clear red border on any keystroke */
   inputEl.addEventListener('input', function () {
     this.style.borderColor = '#1A3050';
     if (errorLabel) errorLabel.style.display = 'none';
